@@ -1,0 +1,81 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.login-logo {
+  font-size: 38px;
+  color: #1677ff;
+  margin-bottom: 15px;
+}
+
+.login-title {
+  margin-bottom: 5px !important;
+}
+
+.login-form {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.login-demo {
+  padding: 12px;
+  background: #f5f7fb;
+  border-radius: 8px;
+}
+
+.dashboard-page {
+  padding: 30px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.dashboard-icon {
+  font-size: 30px;
+  color: #1677ff;
+}
+
+.dashboard-welcome {
+  margin-top: 25px;
+  border-radius: 12px;
+}
+
+@media (max-width: 576px) {
+  .dashboard-page {
+    padding: 16px;
+  }
+
+  .dashboard-header {
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
